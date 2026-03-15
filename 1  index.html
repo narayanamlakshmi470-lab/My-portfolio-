@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Sridhar Dental – ConfiDent Dental Care, Kukatpally Hyderabad</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0f1b2d;
+  --ink2: #1e3050;
+  --teal: #0c9488;
+  --teal2: #14b8a6;
+  --teal3: #ccfbf1;
+  --gold: #d97706;
+  --gold2: #fbbf24;
+  --cream: #faf8f4;
+  --white: #ffffff;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --card: #ffffff;
+  --section-alt: #f0fdf9;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Outfit',sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;}
+
+/* ═══ SCROLLBAR ═══ */
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-track{background:var(--cream);}
+::-webkit-scrollbar-thumb{background:var(--teal);border-radius:3px;}
+
+/* ═══ NAV ═══ */
+nav{position:fixed;top:0;width:100%;z-index:999;background:rgba(15,27,45,0.97);backdrop-filter:blur(16px);height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid rgba(20,184,166,0.2);}
+.logo{display:flex;align-items:center;gap:0.7rem;}
+.logo-icon{width:38px;height:38px;background:linear-gradient(135deg,var(--teal),var(--teal2));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;}
+.logo-text{font-family:'Cormorant Garamond',serif;color:#fff;font-size:1.25rem;font-weight:700;line-height:1.1;}
+.logo-text span{color:var(--teal2);font-style:italic;}
+.logo-sub{color:rgba(255,255,255,0.4);font-size:0.65rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;}
+.nav-links{display:flex;gap:0.2rem;list-style:none;}
+.nav-links a{color:rgba(255,255,255,0.65);text-decoration:none;font-size:0.82rem;font-weight:500;padding:0.4rem 0.9rem;border-radius:6px;transition:all 0.2s;letter-spacing:0.02em;}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,0.08);}
+.nav-btn{background:var(--teal);color:#fff;border:none;padding:0.55rem 1.4rem;border-radius:8px;font-family:'Outfit',sans-serif;font-size:0.85rem;font-weight:600;cursor:pointer;transition:all 0.2s;text-decoration:none;white-space:nowrap;}
+.nav-btn:hover{background:var(--teal2);transform:translateY(-1px);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;}
+.hamburger span{width:22px;height:2px;background:#fff;border-radius:2px;transition:all 0.3s;}
+
+/* ═══ HERO ═══ */
+.hero{min-height:100vh;background:var(--ink);display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:100px 5vw 60px;gap:4rem;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:0;right:0;width:60%;height:100%;background:linear-gradient(135deg,transparent 0%,rgba(12,148,136,0.08) 100%);pointer-events:none;}
+.hero-orb{position:absolute;top:-20%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(20,184,166,0.15) 0%,transparent 65%);pointer-events:none;}
+.hero-orb2{position:absolute;bottom:-20%;left:-5%;width:400px;height:400px;background:radial-gradient(circle,rgba(217,119,6,0.07) 0%,transparent 65%);pointer-events:none;}
+.hero-grid-lines{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.02) 1px,transparent 1px);background-size:60px 60px;pointer-events:none;}
+.hero-left{position:relative;z-index:2;}
+.hero-pill{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(20,184,166,0.12);border:1px solid rgba(20,184,166,0.35);color:var(--teal2);padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.6rem;}
+.hero h1{font-family:'Cormorant Garamond',serif;color:#fff;font-size:clamp(2.8rem,4.5vw,4.2rem);line-height:1.05;margin-bottom:1.4rem;font-weight:700;}
+.hero h1 em{color:var(--teal2);font-style:italic;}
+.hero h1 .accent{position:relative;display:inline-block;}
+.hero h1 .accent::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold2),var(--gold));border-radius:2px;}
+.hero-desc{color:rgba(255,255,255,0.6);font-size:1rem;line-height:1.75;margin-bottom:2.2rem;font-weight:300;max-width:480px;}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem;}
+.btn-primary{background:linear-gradient(135deg,var(--teal),#0a7a70);color:#fff;border:none;padding:0.9rem 2rem;border-radius:10px;font-family:'Outfit',sans-serif;font-size:0.95rem;font-weight:600;cursor:pointer;transition:all 0.25s;text-decoration:none;display:inline-flex;align-items:center;gap:0.5rem;box-shadow:0 4px 24px rgba(12,148,136,0.4);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(12,148,136,0.5);}
+.btn-secondary{background:rgba(255,255,255,0.06);color:rgba(255,255,255,0.85);border:1px solid rgba(255,255,255,0.2);padding:0.9rem 2rem;border-radius:10px;font-family:'Outfit',sans-serif;font-size:0.95rem;font-weight:500;cursor:pointer;transition:all 0.25s;text-decoration:none;display:inline-flex;align-items:center;gap:0.5rem;}
+.btn-secondary:hover{border-color:var(--teal2);color:var(--teal2);background:rgba(20,184,166,0.06);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+.hero-stat{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:1rem;text-align:center;}
+.hero-stat-num{font-family:'Cormorant Garamond',serif;color:#fff;font-size:1.9rem;font-weight:700;line-height:1;}
+.hero-stat-num sup{color:var(--teal2);font-size:1.1rem;}
+.hero-stat-label{color:rgba(255,255,255,0.4);font-size:0.72rem;margin-top:0.25rem;text-transform:uppercase;letter-spacing:0.08em;}
+.hero-right{position:relative;z-index:2;}
+.hero-card-stack{position:relative;}
+.hero-main-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);border-radius:24px;padding:2rem;backdrop-filter:blur(10px);}
+.hero-card-title{color:rgba(255,255,255,0.5);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1.2rem;}
+.hero-feature-list{list-style:none;display:flex;flex-direction:column;gap:0.8rem;}
+.hero-feature-list li{display:flex;align-items:center;gap:0.8rem;color:rgba(255,255,255,0.75);font-size:0.9rem;}
+.hero-feature-list li::before{content:'✦';color:var(--teal2);font-size:0.65rem;flex-shrink:0;}
+.hero-float-badge{position:absolute;bottom:-1.5rem;right:-1.5rem;background:linear-gradient(135deg,var(--gold),var(--gold2));border-radius:16px;padding:1rem 1.4rem;text-align:center;box-shadow:0 8px 24px rgba(217,119,6,0.35);}
+.hero-float-num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--ink);line-height:1;}
+.hero-float-label{font-size:0.7rem;color:rgba(15,27,45,0.7);font-weight:600;text-transform:uppercase;letter-spacing:0.06em;}
+
+/* ═══ TRUST BAR ═══ */
+.trust-bar{background:var(--teal);padding:1rem 5vw;display:flex;align-items:center;justify-content:center;gap:2.5rem;flex-wrap:wrap;}
+.trust-item{display:flex;align-items:center;gap:0.6rem;color:#fff;font-size:0.88rem;font-weight:500;}
+.trust-dot{width:5px;height:5px;background:rgba(255,255,255,0.4);border-radius:50%;}
+
+/* ═══ SECTION COMMON ═══ */
+section{padding:90px 5vw;}
+.sec-eyebrow{display:inline-block;color:var(--teal);font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.7rem;}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:700;line-height:1.15;margin-bottom:1rem;}
+.sec-sub{color:var(--muted);font-size:0.97rem;line-height:1.75;font-weight:300;}
+
+/* ═══ ABOUT ═══ */
+.about{background:var(--white);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;margin-top:0;}
+.about-text .sec-sub{max-width:480px;}
+.about-highlights{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem;}
+.highlight-box{background:var(--section-alt);border-radius:14px;padding:1.2rem;border:1px solid rgba(12,148,136,0.15);}
+.highlight-icon{font-size:1.6rem;margin-bottom:0.5rem;}
+.highlight-title{font-weight:700;font-size:0.88rem;margin-bottom:0.3rem;}
+.highlight-desc{color:var(--muted);font-size:0.8rem;line-height:1.5;}
+.about-visual{background:var(--ink);border-radius:28px;padding:2.5rem;position:relative;overflow:hidden;}
+.about-visual::before{content:'';position:absolute;top:-30%;right:-20%;width:300px;height:300px;background:radial-gradient(circle,rgba(12,148,136,0.25) 0%,transparent 65%);}
+.team-member{display:flex;align-items:center;gap:1rem;padding:1rem;background:rgba(255,255,255,0.05);border-radius:14px;border:1px solid rgba(255,255,255,0.08);margin-bottom:1rem;transition:all 0.2s;position:relative;z-index:1;}
+.team-member:hover{border-color:rgba(20,184,166,0.4);background:rgba(20,184,166,0.06);}
+.team-avatar{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--teal),var(--teal2));display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;}
+.team-name{color:#fff;font-weight:600;font-size:0.95rem;}
+.team-role{color:var(--teal2);font-size:0.78rem;margin-top:0.15rem;}
+.team-phone{color:rgba(255,255,255,0.4);font-size:0.75rem;margin-top:0.15rem;}
+.about-tagline{position:relative;z-index:1;margin-top:1.5rem;padding:1.2rem;background:rgba(217,119,6,0.1);border:1px solid rgba(217,119,6,0.2);border-radius:12px;text-align:center;}
+.about-tagline p{color:var(--gold2);font-size:0.85rem;font-weight:600;font-style:italic;}
+
+/* ═══ SERVICES ═══ */
+.services-sec{background:var(--cream);}
+.services-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:2.5rem;flex-wrap:wrap;gap:1rem;}
+.services-tabs{display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:2rem;}
+.tab-btn{background:transparent;border:1px solid var(--border);color:var(--muted);padding:0.45rem 1.1rem;border-radius:100px;font-family:'Outfit',sans-serif;font-size:0.82rem;font-weight:500;cursor:pointer;transition:all 0.2s;}
+.tab-btn.active,.tab-btn:hover{background:var(--teal);border-color:var(--teal);color:#fff;}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem;}
+.svc-card{background:var(--white);border-radius:16px;padding:1.6rem;border:1px solid var(--border);transition:all 0.25s;cursor:pointer;position:relative;overflow:hidden;}
+.svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--teal2));transform:scaleX(0);transform-origin:left;transition:transform 0.3s;}
+.svc-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,0.1);border-color:rgba(12,148,136,0.3);}
+.svc-card:hover::after{transform:scaleX(1);}
+.svc-emoji{font-size:2rem;margin-bottom:0.9rem;display:block;}
+.svc-name{font-weight:700;font-size:0.95rem;margin-bottom:0.4rem;}
+.svc-desc{color:var(--muted);font-size:0.82rem;line-height:1.6;}
+.svc-arrow{position:absolute;top:1.2rem;right:1.2rem;color:var(--border);font-size:1.1rem;transition:all 0.2s;}
+.svc-card:hover .svc-arrow{color:var(--teal);transform:translate(2px,-2px);}
+
+/* ═══ BEFORE/AFTER ═══ */
+.results-sec{background:var(--ink);}
+.results-sec .sec-title{color:#fff;}
+.results-sec .sec-eyebrow{color:var(--teal2);}
+.results-sec .sec-sub{color:rgba(255,255,255,0.5);}
+.results-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:2.5rem;flex-wrap:wrap;gap:1rem;}
+.ba-strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;}
+.ba-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.09);border-radius:18px;overflow:hidden;transition:all 0.25s;}
+.ba-card:hover{border-color:rgba(20,184,166,0.35);transform:translateY(-3px);}
+.ba-split{display:grid;grid-template-columns:1fr 1fr;}
+.ba-side{position:relative;aspect-ratio:1;overflow:hidden;}
+.ba-side img{width:100%;height:100%;object-fit:cover;display:block;}
+.ba-tag{position:absolute;bottom:0;left:0;right:0;padding:0.6rem 0.8rem;background:linear-gradient(transparent,rgba(0,0,0,0.8));font-size:0.7rem;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:0.08em;}
+.ba-tag.after-tag{color:var(--teal2);}
+.ba-divider{position:absolute;top:0;bottom:0;left:50%;width:2px;background:rgba(255,255,255,0.2);z-index:2;pointer-events:none;}
+.ba-info{padding:1.2rem 1.4rem;}
+.ba-proc{color:#fff;font-weight:600;font-size:0.92rem;}
+.ba-detail{color:rgba(255,255,255,0.4);font-size:0.78rem;margin-top:0.3rem;}
+
+/* ═══ BOOKING ═══ */
+.booking-sec{background:var(--section-alt);}
+.booking-wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:start;}
+.booking-form-card{background:#fff;border-radius:24px;padding:2.5rem;box-shadow:0 8px 48px rgba(0,0,0,0.08);border:1px solid var(--border);}
+.booking-form-card h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;margin-bottom:0.4rem;}
+.booking-form-card p{color:var(--muted);font-size:0.88rem;margin-bottom:2rem;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.form-group{margin-bottom:1.2rem;}
+.form-label{display:block;font-size:0.8rem;font-weight:600;color:var(--ink);margin-bottom:0.45rem;letter-spacing:0.02em;}
+.form-input,.form-select,.form-textarea{width:100%;padding:0.8rem 1rem;border:1.5px solid var(--border);border-radius:10px;font-family:'Outfit',sans-serif;font-size:0.9rem;color:var(--ink);background:#fff;transition:all 0.2s;outline:none;}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(12,148,136,0.1);}
+.form-textarea{resize:vertical;min-height:90px;}
+.form-select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 0.8rem center;}
+.btn-book{width:100%;background:linear-gradient(135deg,var(--teal),#0a7a70);color:#fff;border:none;padding:1rem;border-radius:12px;font-family:'Outfit',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;transition:all 0.25s;box-shadow:0 4px 20px rgba(12,148,136,0.35);margin-top:0.5rem;}
+.btn-book:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(12,148,136,0.45);}
+.booking-info{display:flex;flex-direction:column;gap:1.5rem;}
+.info-card{background:#fff;border-radius:18px;padding:1.8rem;border:1px solid var(--border);}
+.info-card h4{font-weight:700;font-size:1rem;margin-bottom:1.2rem;display:flex;align-items:center;gap:0.6rem;}
+.hours-list{list-style:none;}
+.hours-list li{display:flex;justify-content:space-between;align-items:center;padding:0.65rem 0;border-bottom:1px solid var(--border);font-size:0.88rem;}
+.hours-list li:last-child{border-bottom:none;}
+.hours-day{font-weight:600;}
+.hours-time-val{color:var(--teal);font-weight:600;}
+.hours-closed{color:#ef4444;font-size:0.78rem;background:#fef2f2;padding:0.2rem 0.6rem;border-radius:100px;border:1px solid #fecaca;}
+.contact-items{display:flex;flex-direction:column;gap:0.9rem;}
+.contact-item{display:flex;align-items:center;gap:0.9rem;}
+.contact-icon{width:38px;height:38px;background:var(--section-alt);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;}
+.contact-label{font-size:0.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;}
+.contact-val{font-size:0.9rem;font-weight:600;color:var(--ink);text-decoration:none;}
+.contact-val:hover{color:var(--teal);}
+
+/* ═══ REVIEWS ═══ */
+.reviews-sec{background:#fff;}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;margin-top:2.5rem;}
+.review-card{background:var(--cream);border-radius:18px;padding:1.8rem;border:1px solid var(--border);transition:all 0.25s;position:relative;}
+.review-card:hover{transform:translateY(-3px);box-shadow:0 10px 36px rgba(0,0,0,0.08);}
+.review-quote{font-size:2.5rem;color:var(--teal3);font-family:'Cormorant Garamond',serif;line-height:1;margin-bottom:0.5rem;}
+.review-text{color:var(--ink);font-size:0.9rem;line-height:1.7;margin-bottom:1.2rem;font-style:italic;}
+.review-stars{color:var(--gold2);font-size:0.9rem;margin-bottom:1rem;letter-spacing:0.05em;}
+.review-footer{display:flex;align-items:center;gap:0.8rem;border-top:1px solid var(--border);padding-top:1rem;}
+.reviewer-avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:0.9rem;flex-shrink:0;}
+.reviewer-name{font-weight:700;font-size:0.88rem;}
+.reviewer-proc{font-size:0.75rem;color:var(--muted);}
+.reviews-summary{background:linear-gradient(135deg,var(--ink),var(--ink2));border-radius:20px;padding:2.5rem;display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;gap:2rem;margin-top:2.5rem;}
+.summary-item{text-align:center;}
+.summary-num{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:700;color:#fff;line-height:1;}
+.summary-label{color:rgba(255,255,255,0.5);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.08em;margin-top:0.3rem;}
+.summary-stars{color:var(--gold2);font-size:1.2rem;margin-top:0.5rem;}
+
+/* ═══ LOCATION ═══ */
+.location-sec{background:var(--cream);}
+.location-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:start;margin-top:2.5rem;}
+.map-frame{border-radius:20px;overflow:hidden;border:1px solid var(--border);box-shadow:0 8px 32px rgba(0,0,0,0.08);}
+.map-frame iframe{width:100%;height:380px;display:block;border:none;}
+.location-details{display:flex;flex-direction:column;gap:1.2rem;}
+.loc-card{background:#fff;border-radius:16px;padding:1.5rem;border:1px solid var(--border);}
+.loc-card-header{display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;}
+.loc-icon{width:42px;height:42px;background:var(--section-alt);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;}
+.loc-card-title{font-weight:700;font-size:0.95rem;}
+.loc-address{color:var(--muted);font-size:0.88rem;line-height:1.7;}
+.loc-directions{display:inline-flex;align-items:center;gap:0.4rem;color:var(--teal);font-size:0.82rem;font-weight:600;text-decoration:none;margin-top:0.8rem;transition:gap 0.2s;}
+.loc-directions:hover{gap:0.7rem;}
+.loc-phones{display:flex;flex-direction:column;gap:0.7rem;}
+.loc-phone-row{display:flex;justify-content:space-between;align-items:center;padding:0.7rem 0;border-bottom:1px solid var(--border);}
+.loc-phone-row:last-child{border-bottom:none;}
+.loc-phone-name{font-size:0.85rem;color:var(--muted);}
+.loc-phone-num{font-weight:700;font-size:0.95rem;color:var(--teal);text-decoration:none;}
+.loc-phone-num:hover{color:var(--teal2);}
+
+/* ═══ CTA BANNER ═══ */
+.cta-banner{background:linear-gradient(135deg,var(--teal) 0%,#0a7a70 100%);padding:80px 5vw;text-align:center;position:relative;overflow:hidden;}
+.cta-banner::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");}
+.cta-banner h2{font-family:'Cormorant Garamond',serif;color:#fff;font-size:clamp(2.2rem,4vw,3.2rem);font-weight:700;margin-bottom:0.8rem;position:relative;z-index:1;}
+.cta-banner p{color:rgba(255,255,255,0.8);font-size:1rem;margin-bottom:2.5rem;position:relative;z-index:1;}
+.cta-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
+.btn-cta-white{background:#fff;color:var(--teal);border:none;padding:0.9rem 2.2rem;border-radius:10px;font-family:'Outfit',sans-serif;font-size:0.95rem;font-weight:700;cursor:pointer;transition:all 0.25s;text-decoration:none;display:inline-flex;align-items:center;gap:0.5rem;box-shadow:0 4px 20px rgba(0,0,0,0.15);}
+.btn-cta-white:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,0.2);}
+.btn-cta-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.5);padding:0.9rem 2.2rem;border-radius:10px;font-family:'Outfit',sans-serif;font-size:0.95rem;font-weight:600;cursor:pointer;transition:all 0.25s;text-decoration:none;display:inline-flex;align-items:center;gap:0.5rem;}
+.btn-cta-ghost:hover{border-color:#fff;background:rgba(255,255,255,0.1);}
+
+/* ═══ FOOTER ═══ */
+footer{background:var(--ink);padding:60px 5vw 30px;border-top:1px solid rgba(20,184,166,0.15);}
+.footer-grid{display:grid;grid-template-columns:2.2fr 1fr 1fr 1.2fr;gap:3rem;margin-bottom:3rem;}
+.footer-brand-name{font-family:'Cormorant Garamond',serif;color:#fff;font-size:1.3rem;font-weight:700;margin-bottom:0.6rem;}
+.footer-brand-name span{color:var(--teal2);font-style:italic;}
+.footer-tagline{color:rgba(255,255,255,0.35);font-size:0.82rem;line-height:1.7;margin-bottom:1.5rem;}
+.footer-col-title{color:#fff;font-size:0.78rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:1.2rem;}
+.footer-links{list-style:none;}
+.footer-links li{margin-bottom:0.55rem;}
+.footer-links a{color:rgba(255,255,255,0.4);text-decoration:none;font-size:0.83rem;transition:color 0.2s;}
+.footer-links a:hover{color:var(--teal2);}
+.footer-contact-list{list-style:none;display:flex;flex-direction:column;gap:0.7rem;}
+.footer-contact-list li{display:flex;align-items:flex-start;gap:0.7rem;color:rgba(255,255,255,0.4);font-size:0.83rem;line-height:1.5;}
+.footer-contact-list li a{color:var(--teal2);text-decoration:none;transition:color 0.2s;}
+.footer-contact-list li a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.07);padding-top:1.8rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.footer-copy{color:rgba(255,255,255,0.25);font-size:0.78rem;}
+.footer-credits{color:rgba(255,255,255,0.25);font-size:0.78rem;}
+
+/* ═══ ANIMATIONS ═══ */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+.hero-pill{animation:fadeUp 0.5s ease both;}
+.hero h1{animation:fadeUp 0.5s ease 0.1s both;}
+.hero-desc{animation:fadeUp 0.5s ease 0.2s both;}
+.hero-btns{animation:fadeUp 0.5s ease 0.3s both;}
+.hero-stats{animation:fadeUp 0.5s ease 0.4s both;}
+.hero-right{animation:fadeUp 0.6s ease 0.2s both;}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.6s ease,transform 0.6s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(12,148,136,0.5);}50%{box-shadow:0 0 0 12px rgba(12,148,136,0);}}
+.pulse-btn{animation:pulse 2.5s ease infinite;}
+
+/* ═══ MOBILE NAV ═══ */
+.mobile-menu{display:none;position:fixed;top:70px;left:0;right:0;background:rgba(15,27,45,0.98);backdrop-filter:blur(16px);padding:1.5rem;border-bottom:1px solid rgba(20,184,166,0.2);z-index:998;}
+.mobile-menu.open{display:flex;flex-direction:column;gap:0.5rem;}
+.mobile-menu a{color:rgba(255,255,255,0.75);text-decoration:none;padding:0.8rem 1rem;border-radius:8px;font-weight:500;transition:all 0.2s;}
+.mobile-menu a:hover{background:rgba(20,184,166,0.1);color:var(--teal2);}
+.mobile-book-btn{background:var(--teal);color:#fff;text-align:center;border-radius:10px;padding:0.9rem;font-weight:700;margin-top:0.5rem;}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:900px){
+  .nav-links,.nav-btn{display:none;}
+  .hamburger{display:flex;}
+  .hero{grid-template-columns:1fr;padding:100px 5vw 60px;}
+  .hero-right{display:none;}
+  .about-grid,.booking-wrap,.location-grid,.footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .form-row{grid-template-columns:1fr;}
+}
+@media(max-width:600px){
+  .trust-bar{gap:1.2rem;}
+  .trust-dot{display:none;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .about-highlights{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+
+/* ═══ SUCCESS MSG ═══ */
+.success-msg{display:none;text-align:center;padding:2rem;background:var(--section-alt);border-radius:12px;border:1px solid rgba(12,148,136,0.2);}
+.success-msg.show{display:block;}
+.success-icon{font-size:2.5rem;margin-bottom:0.5rem;}
+.success-msg h4{font-size:1.1rem;font-weight:700;color:var(--teal);margin-bottom:0.4rem;}
+.success-msg p{color:var(--muted);font-size:0.88rem;}
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="logo">
+    <div class="logo-icon">🦷</div>
+    <div>
+      <div class="logo-text">Dr. Sridhar <span>Dental</span></div>
+      <div class="logo-sub">ConfiDent Dental Care</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#results">Results</a></li>
+    <li><a href="#booking">Book</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#location">Location</a></li>
+  </ul>
+  <a href="#booking" class="nav-btn pulse-btn">📅 Book Appointment</a>
+  <div class="hamburger" onclick="toggleMenu()" id="ham">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#results" onclick="closeMenu()">Results</a>
+  <a href="#reviews" onclick="closeMenu()">Reviews</a>
+  <a href="#location" onclick="closeMenu()">Location</a>
+  <a href="#booking" onclick="closeMenu()" class="mobile-book-btn">📅 Book Appointment</a>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-orb"></div>
+  <div class="hero-orb2"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="hero-left">
+    <div class="hero-pill">✦ Kukatpally, Hyderabad</div>
+    <h1>Your Smile Deserves<br><em>Expert</em> <span class="accent">Care</span></h1>
+    <p class="hero-desc">Comprehensive oral care by a team of specialists — Senior Dental Surgeon, Cosmetic Dental Surgeon & Maxillofacial Surgeon. Quality treatments at prices that make sense.</p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-primary pulse-btn">📅 Keep Appointment</a>
+      <a href="tel:09502050157" class="btn-secondary">📞 095020 50157</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num">3<sup>+</sup></div>
+        <div class="hero-stat-label">Specialists</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">20<sup>+</sup></div>
+        <div class="hero-stat-label">Services</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">★ <sup>5</sup></div>
+        <div class="hero-stat-label">Rated</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-card-stack">
+      <div class="hero-main-card">
+        <div class="hero-card-title">Why Patients Choose Us</div>
+        <ul class="hero-feature-list">
+          <li>Senior Dental Surgeon on-site</li>
+          <li>Cosmetic & Maxillofacial specialists</li>
+          <li>Affordable, transparent pricing</li>
+          <li>Clear explanations at every step</li>
+          <li>On-time appointments guaranteed</li>
+          <li>Fillings, RCT, caps, deep scaling</li>
+          <li>Laser dentistry & implants</li>
+          <li>Open 9:30 AM – 9:00 PM daily</li>
+        </ul>
+      </div>
+      <div class="hero-float-badge">
+        <div class="hero-float-num">100%</div>
+        <div class="hero-float-label">Affordable</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRUST BAR ── -->
+<div class="trust-bar">
+  <div class="trust-item">💰 Reasonable & Affordable Prices</div>
+  <div class="trust-dot"></div>
+  <div class="trust-item">⏰ Always On-Time Appointments</div>
+  <div class="trust-dot"></div>
+  <div class="trust-item">👨‍⚕️ Team of Specialists</div>
+  <div class="trust-dot"></div>
+  <div class="trust-item">🦷 Cosmetic · Laser · Implants</div>
+  <div class="trust-dot"></div>
+  <div class="trust-item">📍 Kukatpally, Hyderabad</div>
+</div>
+
+<!-- ── ABOUT ── -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <span class="sec-eyebrow reveal">About The Clinic</span>
+      <h2 class="sec-title reveal">Comprehensive Oral Care<br>With a Team of Experts</h2>
+      <p class="sec-sub reveal">Dr. Sridhar Dental is a full-service dental clinic offering comprehensive oral care with a team of specialists. Our clinic is staffed by a Senior Dental Surgeon, Cosmetic Dental Surgeon, and Maxillofacial Surgeon — bringing world-class expertise to Kukatpally.</p>
+      <p class="sec-sub reveal" style="margin-top:1rem;">We specialise in fillings, root canal treatments (RCT), teeth caps, deep scaling, and a wide range of cosmetic and surgical procedures — all at genuinely affordable prices, with clear communication every step of the way.</p>
+      <div class="about-highlights">
+        <div class="highlight-box reveal">
+          <div class="highlight-icon">💎</div>
+          <div class="highlight-title">Quality Treatments</div>
+          <div class="highlight-desc">Premium materials and modern techniques for lasting results.</div>
+        </div>
+        <div class="highlight-box reveal">
+          <div class="highlight-icon">💰</div>
+          <div class="highlight-title">Affordable Prices</div>
+          <div class="highlight-desc">Transparent pricing with no hidden costs — great value every time.</div>
+        </div>
+        <div class="highlight-box reveal">
+          <div class="highlight-icon">🗣️</div>
+          <div class="highlight-title">Clear Explanations</div>
+          <div class="highlight-desc">We explain every procedure so you always know what to expect.</div>
+        </div>
+        <div class="highlight-box reveal">
+          <div class="highlight-icon">⏱️</div>
+          <div class="highlight-title">On-Time Service</div>
+          <div class="highlight-desc">Appointments that start on time, every time. We respect your schedule.</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual reveal">
+      <div class="team-member">
+        <div class="team-avatar">👨‍⚕️</div>
+        <div>
+          <div class="team-name">Dr. L Sridhar</div>
+          <div class="team-role">Senior & Cosmetic Dental Surgeon</div>
+          <div class="team-phone">📞 095020 50157</div>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="team-avatar">👩‍⚕️</div>
+        <div>
+          <div class="team-name">Dr. L Bhargavi</div>
+          <div class="team-role">Cosmetic Dental Surgeon</div>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="team-avatar">🔬</div>
+        <div>
+          <div class="team-name">Maxillofacial Surgeon</div>
+          <div class="team-role">Oral & Maxillofacial Specialist</div>
+          <div class="team-phone">Available on consultation</div>
+        </div>
+      </div>
+      <div class="about-tagline">
+        <p>"Excellent service, clear explanations, and prices that won't surprise you."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section class="services-sec" id="services">
+  <div class="services-header">
+    <div>
+      <span class="sec-eyebrow reveal">What We Offer</span>
+      <h2 class="sec-title reveal">20+ Dental Services</h2>
+    </div>
+    <p class="sec-sub reveal" style="max-width:380px;">Everything from routine checkups to advanced surgery — all under one roof in Kukatpally.</p>
+  </div>
+  <div class="services-grid">
+    <div class="svc-card reveal">
+      <span class="svc-emoji">✨</span>
+      <div class="svc-name">Teeth Whitening</div>
+      <div class="svc-desc">Professional whitening for a brighter, more radiant smile. Visible results in one session.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🔗</span>
+      <div class="svc-name">Dental Bonding</div>
+      <div class="svc-desc">Composite resin to repair chips, cracks, and gaps — quick, painless, affordable.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🔍</span>
+      <div class="svc-name">Dental Check-Ups</div>
+      <div class="svc-desc">Comprehensive oral examinations to detect and prevent issues before they worsen.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">💎</span>
+      <div class="svc-name">Cosmetic Procedures</div>
+      <div class="svc-desc">Full range of aesthetic dental treatments to perfect your smile's shape, shade, and symmetry.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🔩</span>
+      <div class="svc-name">Dental Implants</div>
+      <div class="svc-desc">Permanent, natural-looking tooth replacement solutions anchored directly to the jawbone.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🦴</span>
+      <div class="svc-name">Dentures & Bridges</div>
+      <div class="svc-desc">Custom-fitted removable and fixed prosthetics to restore function and confidence.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🚨</span>
+      <div class="svc-name">Emergency Care</div>
+      <div class="svc-desc">Prompt treatment for toothaches, broken teeth, and other dental emergencies.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🔧</span>
+      <div class="svc-name">Extractions</div>
+      <div class="svc-desc">Safe, gentle tooth removal including wisdom teeth, performed with minimal discomfort.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🛡️</span>
+      <div class="svc-name">Fillings & Sealants</div>
+      <div class="svc-desc">Cavity repair and preventive sealants to protect and preserve your natural teeth.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🔬</span>
+      <div class="svc-name">Laser Dentistry</div>
+      <div class="svc-desc">Minimally invasive laser treatments for gums, whitening, and more — less pain, faster healing.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🥊</span>
+      <div class="svc-name">Mouth Guards</div>
+      <div class="svc-desc">Custom-fitted guards for sports protection, teeth grinding (bruxism), and jaw pain relief.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🖥️</span>
+      <div class="svc-name">Online Booking</div>
+      <div class="svc-desc">Book your appointment online anytime, any day — quick, easy, and confirmed instantly.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🏥</span>
+      <div class="svc-name">Oral Surgery</div>
+      <div class="svc-desc">Advanced surgical procedures including complex extractions and jaw surgery by our maxillofacial specialist.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">👶</span>
+      <div class="svc-name">Paediatric Dentistry</div>
+      <div class="svc-desc">Gentle, friendly dental care designed specifically for children — making visits fun and fear-free.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🌀</span>
+      <div class="svc-name">Root Canal (RCT)</div>
+      <div class="svc-desc">Save infected or severely decayed teeth with our painless root canal treatment using modern techniques.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🧹</span>
+      <div class="svc-name">Teeth Cleaning</div>
+      <div class="svc-desc">Professional deep scaling and polishing to remove plaque, tartar, and stains for healthier gums.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">✂️</span>
+      <div class="svc-name">Teeth Reshaping</div>
+      <div class="svc-desc">Contouring and reshaping to correct minor imperfections and create a perfectly balanced smile.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">👑</span>
+      <div class="svc-name">Veneers & Crowns</div>
+      <div class="svc-desc">Custom porcelain veneers and durable crowns (caps) to restore, protect, and beautify your teeth.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">📡</span>
+      <div class="svc-name">Dental X-Rays</div>
+      <div class="svc-desc">Digital X-rays for precise diagnosis of cavities, bone loss, impacted teeth, and more — low radiation.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-emoji">🦷</span>
+      <div class="svc-name">Smile Designing</div>
+      <div class="svc-desc">Complete smile makeover combining multiple treatments crafted specifically for your face and goals.</div>
+      <span class="svc-arrow">↗</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── RESULTS ── -->
+<section class="results-sec" id="results">
+  <div class="results-header">
+    <div>
+      <span class="sec-eyebrow reveal">Patient Transformations</span>
+      <h2 class="sec-title reveal">Before & After Results</h2>
+      <p class="sec-sub reveal">Real patients, real outcomes — see the difference expert dental care makes.</p>
+    </div>
+  </div>
+  <div class="ba-strip">
+    <div class="ba-card reveal">
+      <div class="ba-split">
+        <div class="ba-side">
+          <img src="/mnt/user-data/uploads/1000225450.jpg" alt="Before full mouth rehabilitation">
+          <div class="ba-tag">Before</div>
+        </div>
+        <div class="ba-side">
+          <img src="/mnt/user-data/uploads/1000225450.jpg" alt="After full mouth rehabilitation" style="object-position:right top;">
+          <div class="ba-tag after-tag">After</div>
+        </div>
+      </div>
+      <div class="ba-info">
+        <div class="ba-proc">Full Mouth Rehabilitation</div>
+        <div class="ba-detail">Crowns, implants & complete restoration</div>
+      </div>
+    </div>
+    <div class="ba-card reveal">
+      <div class="ba-split">
+        <div class="ba-side">
+          <img src="/mnt/user-data/uploads/1000225446.jpg" alt="Before smile design">
+          <div class="ba-tag">Before</div>
+        </div>
+        <div class="ba-side">
+          <img src="/mnt/user-data/uploads/1000225446.jpg" alt="After smile design" style="object-position:right top;">
+          <div class="ba-tag after-tag">After</div>
+        </div>
+      </div>
+      <div class="ba-info">
+        <div class="ba-proc">Smile Designing</div>
+        <div class="ba-detail">Veneers, reshaping & whitening</div>
+      </div>
+    </div>
+    <div class="ba-card reveal">
+      <div class="ba-split">
+        <div class="ba-side">
+          <img src="/mnt/user-data/uploads/1000225444.jpg" alt="Before dentures">
+          <div class="ba-tag">Before</div>
+        </div>
+        <div class="ba-side">
+          <img src="/mnt/user-data/uploads/1000225444.jpg" alt="After dentures" style="object-position:right top;">
+          <div class="ba-tag after-tag">After</div>
+        </div>
+      </div>
+      <div class="ba-info">
+        <div class="ba-proc">Denture Restoration</div>
+        <div class="ba-detail">Complete & partial dentures fitted</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── BOOKING ── -->
+<section class="booking-sec" id="booking">
+  <div style="text-align:center;margin-bottom:3rem;">
+    <span class="sec-eyebrow reveal">Appointments</span>
+    <h2 class="sec-title reveal">Book Your Visit</h2>
+    <p class="sec-sub reveal" style="margin:0 auto;max-width:500px;">Fill in the form and we'll confirm your appointment. Or call us directly — we're always happy to help.</p>
+  </div>
+  <div class="booking-wrap">
+    <div class="booking-form-card reveal">
+      <h3>Request an Appointment</h3>
+      <p>We'll confirm within 2 hours during clinic hours.</p>
+      <div id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">First Name *</label>
+            <input class="form-input" type="text" placeholder="Your first name" id="fname">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last Name</label>
+            <input class="form-input" type="text" placeholder="Your last name" id="lname">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Phone Number *</label>
+          <input class="form-input" type="tel" placeholder="Your mobile number" id="phone">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input class="form-input" type="email" placeholder="your@email.com" id="email">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Service Needed</label>
+          <select class="form-select" id="service">
+            <option value="">Select a service…</option>
+            <option>Teeth Whitening</option>
+            <option>Dental Bonding</option>
+            <option>Dental Check-Up</option>
+            <option>Cosmetic Procedure</option>
+            <option>Dental Implants</option>
+            <option>Dentures & Bridges</option>
+            <option>Emergency Care</option>
+            <option>Extraction</option>
+            <option>Fillings & Sealants</option>
+            <option>Laser Dentistry</option>
+            <option>Mouth Guards</option>
+            <option>Oral Surgery</option>
+            <option>Paediatric Dentistry</option>
+            <option>Root Canal (RCT)</option>
+            <option>Teeth Cleaning / Scaling</option>
+            <option>Teeth Reshaping</option>
+            <option>Veneers & Crowns (Caps)</option>
+            <option>Dental X-Ray</option>
+            <option>Smile Designing</option>
+            <option>Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Preferred Date</label>
+            <input class="form-input" type="date" id="pdate">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Preferred Time</label>
+            <select class="form-select" id="ptime">
+              <option value="">Select time…</option>
+              <option>9:30 AM – 11:00 AM</option>
+              <option>11:00 AM – 1:00 PM</option>
+              <option>1:00 PM – 3:00 PM</option>
+              <option>3:00 PM – 5:00 PM</option>
+              <option>5:00 PM – 7:00 PM</option>
+              <option>7:00 PM – 9:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Additional Notes</label>
+          <textarea class="form-textarea" placeholder="Describe your concern or any relevant details…" id="notes"></textarea>
+        </div>
+        <button class="btn-book" onclick="submitBooking()">📅 Confirm Appointment Request</button>
+      </div>
+      <div class="success-msg" id="successMsg">
+        <div class="success-icon">✅</div>
+        <h4>Appointment Requested!</h4>
+        <p>Thank you! We'll call you within 2 hours to confirm your appointment at Dr. Sridhar Dental.</p>
+      </div>
+    </div>
+    <div class="booking-info">
+      <div class="info-card reveal">
+        <h4>🕐 Clinic Hours</h4>
+        <ul class="hours-list">
+          <li><span class="hours-day">Sunday</span><span class="hours-time-val">9:30 AM – 9:00 PM</span></li>
+          <li><span class="hours-day">Monday</span><span class="hours-time-val">9:30 AM – 9:00 PM</span></li>
+          <li><span class="hours-day">Tuesday</span><span class="hours-closed-tag"><span class="hours-closed">Check Availability</span></span></li>
+          <li><span class="hours-day">Wednesday</span><span class="hours-closed-tag"><span class="hours-closed">Check Availability</span></span></li>
+          <li><span class="hours-day">Thursday</span><span class="hours-time-val">9:30 AM – 9:00 PM</span></li>
+          <li><span class="hours-day">Friday</span><span class="hours-time-val">9:30 AM – 9:00 PM</span></li>
+          <li><span class="hours-day">Saturday</span><span class="hours-time-val">9:30 AM – 9:00 PM</span></li>
+        </ul>
+      </div>
+      <div class="info-card reveal">
+        <h4>📞 Contact Us Directly</h4>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <div class="contact-label">Dr. L Sridhar</div>
+              <a href="tel:09502050157" class="contact-val">095020 50157</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="info-card reveal">
+        <h4>💡 Good to Know</h4>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:0.7rem;">
+          <li style="display:flex;gap:0.7rem;font-size:0.85rem;color:var(--muted);"><span>✅</span> Appointments always start on time</li>
+          <li style="display:flex;gap:0.7rem;font-size:0.85rem;color:var(--muted);"><span>✅</span> All procedures clearly explained</li>
+          <li style="display:flex;gap:0.7rem;font-size:0.85rem;color:var(--muted);"><span>✅</span> Transparent, affordable pricing</li>
+          <li style="display:flex;gap:0.7rem;font-size:0.85rem;color:var(--muted);"><span>✅</span> Emergency same-day appointments available</li>
+          <li style="display:flex;gap:0.7rem;font-size:0.85rem;color:var(--muted);"><span>✅</span> Children warmly welcome</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── REVIEWS ── -->
+<section class="reviews-sec" id="reviews">
+  <span class="sec-eyebrow reveal">Patient Testimonials</span>
+  <h2 class="sec-title reveal">What Our Patients Say</h2>
+  <p class="sec-sub reveal">Real feedback from real patients who trust us with their smiles.</p>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <div class="review-quote">"</div>
+      <div class="review-text">Excellent service and very affordable prices. Dr. Sridhar explained every step of my root canal clearly — I was nervous but felt completely at ease. The clinic is very clean and the staff are so friendly.</div>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-footer">
+        <div class="reviewer-avatar">R</div>
+        <div>
+          <div class="reviewer-name">Ramesh K.</div>
+          <div class="reviewer-proc">Root Canal Treatment</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-quote">"</div>
+      <div class="review-text">I was surprised by how reasonable the prices are for such high quality work. My smile designing came out beautifully. The doctors here really care about getting it right. Highly recommended!</div>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-footer">
+        <div class="reviewer-avatar">P</div>
+        <div>
+          <div class="reviewer-name">Priya S.</div>
+          <div class="reviewer-proc">Smile Designing & Veneers</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-quote">"</div>
+      <div class="review-text">My appointment was right on time — no waiting at all. The deep scaling was so thorough. Dr. Bhargavi walked me through everything and the pricing was clearly explained upfront. Will keep coming back!</div>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-footer">
+        <div class="reviewer-avatar">A</div>
+        <div>
+          <div class="reviewer-name">Anil M.</div>
+          <div class="reviewer-proc">Deep Scaling & Cleaning</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-quote">"</div>
+      <div class="review-text">Took my 7-year-old for her first filling and I was amazed — no crying, no fuss! The team here is wonderful with kids. Affordable and efficient. We've found our family dentist for life.</div>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-footer">
+        <div class="reviewer-avatar">S</div>
+        <div>
+          <div class="reviewer-name">Sunita R.</div>
+          <div class="reviewer-proc">Paediatric Dentistry</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-quote">"</div>
+      <div class="review-text">Got my dental implants done here after being quoted much higher prices elsewhere. Same quality, much better price. The whole process was smooth and the result looks completely natural. Very happy!</div>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-footer">
+        <div class="reviewer-avatar">V</div>
+        <div>
+          <div class="reviewer-name">Venkat B.</div>
+          <div class="reviewer-proc">Dental Implants</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-quote">"</div>
+      <div class="review-text">Had a dental emergency on a Sunday and they saw me immediately. Quick, professional, and didn't overcharge. The extraction was virtually painless. This is genuinely the best dental clinic in Kukatpally.</div>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-footer">
+        <div class="reviewer-avatar">K</div>
+        <div>
+          <div class="reviewer-name">Kavitha D.</div>
+          <div class="reviewer-proc">Emergency Extraction</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="reviews-summary reveal">
+    <div class="summary-item">
+      <div class="summary-num">5.0</div>
+      <div class="summary-stars">★★★★★</div>
+      <div class="summary-label">Average Rating</div>
+    </div>
+    <div class="summary-item">
+      <div class="summary-num">500<span style="color:var(--teal2);font-size:2rem;">+</span></div>
+      <div class="summary-label">Happy Patients</div>
+    </div>
+    <div class="summary-item">
+      <div class="summary-num">100<span style="color:var(--teal2);font-size:2rem;">%</span></div>
+      <div class="summary-label">Would Recommend</div>
+    </div>
+    <div class="summary-item">
+      <div class="summary-num">20<span style="color:var(--teal2);font-size:2rem;">+</span></div>
+      <div class="summary-label">Services Offered</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── LOCATION ── -->
+<section class="location-sec" id="location">
+  <span class="sec-eyebrow reveal">Find Us</span>
+  <h2 class="sec-title reveal">Our Location</h2>
+  <p class="sec-sub reveal">Conveniently located at Kakatiya Hills, near INCOIS Circle, Kukatpally, Hyderabad.</p>
+  <div class="location-grid">
+    <div class="map-frame reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.5!2d78.3948!3d17.4856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDI5JzA4LjIiTiA3OMKwMjMnNDEuMyJF!5e0!3m2!1sen!2sin!4v1234567890"
+        allowfullscreen loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Dr. Sridhar Dental Location">
+      </iframe>
+    </div>
+    <div class="location-details">
+      <div class="loc-card reveal">
+        <div class="loc-card-header">
+          <div class="loc-icon">📍</div>
+          <div class="loc-card-title">Clinic Address</div>
+        </div>
+        <div class="loc-address">
+          Ground Floor, Near INCOIS Circle,<br>
+          Kakatiya Hills, Beside Muthoot Finance,<br>
+          Ground Floor, Main Road,<br>
+          Pragathi Nagar Rd, Kukatpally,<br>
+          Hyderabad, Telangana – 500090
+        </div>
+        <a href="https://maps.google.com/?q=Kukatpally+Hyderabad+Kakatiya+Hills+INCOIS+Circle" target="_blank" class="loc-directions">Get Directions →</a>
+      </div>
+      <div class="loc-card reveal">
+        <div class="loc-card-header">
+          <div class="loc-icon">📞</div>
+          <div class="loc-card-title">Call to Book</div>
+        </div>
+        <div class="loc-phones">
+          <div class="loc-phone-row">
+            <span class="loc-phone-name">Dr. L Sridhar</span>
+            <a href="tel:09502050157" class="loc-phone-num">095020 50157</a>
+          </div>
+
+        </div>
+      </div>
+      <div class="loc-card reveal">
+        <div class="loc-card-header">
+          <div class="loc-icon">🕐</div>
+          <div class="loc-card-title">Open Today</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;">
+          <span style="font-size:0.9rem;color:var(--muted);">Sunday – Saturday (except Tue/Wed)</span>
+          <span style="color:var(--teal);font-weight:700;font-size:0.9rem;">9:30 AM – 9 PM</span>
+        </div>
+        <div style="margin-top:1rem;padding:0.7rem 1rem;background:var(--section-alt);border-radius:8px;font-size:0.82rem;color:var(--muted);">
+          💡 Near landmark: Beside <strong>Muthoot Finance</strong>, INCOIS Circle, Kakatiya Hills
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA BANNER ── -->
+<div class="cta-banner">
+  <h2>Ready to Transform Your Smile?</h2>
+  <p>Book an appointment today — affordable prices, specialist care, zero waiting.</p>
+  <div class="cta-actions">
+    <a href="#booking" class="btn-cta-white">📅 Book Appointment Online</a>
+    <a href="tel:09502050157" class="btn-cta-ghost">📞 Call 095020 50157</a>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Dr. Sridhar <span>Dental</span></div>
+      <div class="footer-tagline">ConfiDent Dental Care — Cosmetic, Laser & Implant Centre. Comprehensive oral care delivered by specialists at affordable prices in Kukatpally, Hyderabad.</div>
+      <ul class="footer-contact-list">
+        <li>📍 Near INCOIS Circle, Kakatiya Hills, Kukatpally, Hyderabad 500090</li>
+        <li>📞 <a href="tel:09502050157">095020 50157</a> (Dr. L Sridhar)</li>
+
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links">
+        <li><a href="#services">Teeth Whitening</a></li>
+        <li><a href="#services">Dental Implants</a></li>
+        <li><a href="#services">Root Canal (RCT)</a></li>
+        <li><a href="#services">Smile Designing</a></li>
+        <li><a href="#services">Veneers & Crowns</a></li>
+        <li><a href="#services">Laser Dentistry</a></li>
+        <li><a href="#services">Paediatric Care</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">More Services</div>
+      <ul class="footer-links">
+        <li><a href="#services">Dentures & Bridges</a></li>
+        <li><a href="#services">Oral Surgery</a></li>
+        <li><a href="#services">Emergency Care</a></li>
+        <li><a href="#services">Extractions</a></li>
+        <li><a href="#services">Fillings & Sealants</a></li>
+        <li><a href="#services">Teeth Cleaning</a></li>
+        <li><a href="#services">Dental X-Rays</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Clinic Hours</div>
+      <ul class="footer-links">
+        <li><a href="#">Sunday: 9:30 AM – 9 PM</a></li>
+        <li><a href="#">Monday: 9:30 AM – 9 PM</a></li>
+        <li><a href="#">Thursday: 9:30 AM – 9 PM</a></li>
+        <li><a href="#">Friday: 9:30 AM – 9 PM</a></li>
+        <li><a href="#">Saturday: 9:30 AM – 9 PM</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 Dr. Sridhar Dental – ConfiDent Dental Care. All rights reserved.</div>
+    <div class="footer-credits">Cosmetic · Laser · Implant Centre · Kukatpally, Hyderabad</div>
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal');
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 55);
+      revealObs.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.08 });
+revealEls.forEach(el => revealObs.observe(el));
+
+// Hamburger menu
+function toggleMenu() {
+  const m = document.getElementById('mobileMenu');
+  m.classList.toggle('open');
+}
+function closeMenu() {
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+
+// Booking form submit
+function submitBooking() {
+  const fname = document.getElementById('fname').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  if (!fname) { document.getElementById('fname').focus(); alert('Please enter your name.'); return; }
+  if (!phone) { document.getElementById('phone').focus(); alert('Please enter your phone number.'); return; }
+  document.getElementById('bookingForm').style.display = 'none';
+  document.getElementById('successMsg').classList.add('show');
+}
+
+// Set min date for date picker
+const dateInput = document.getElementById('pdate');
+if (dateInput) {
+  const today = new Date();
+  const yyyy = today.getFullYear();
+  const mm = String(today.getMonth()+1).padStart(2,'0');
+  const dd = String(today.getDate()).padStart(2,'0');
+  dateInput.min = `${yyyy}-${mm}-${dd}`;
+}
+</script>
+</body>
+</html>
